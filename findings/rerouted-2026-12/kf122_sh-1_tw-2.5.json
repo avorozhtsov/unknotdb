@@ -1,0 +1,96 @@
+{
+  "record": "kf122_sh-1_tw-2.5",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/S_30_d4725_Z3_chiral__m01_complete_invariants.json",
+    "sha256": "fbff9211e8815e11bf2a450385d8be3b7bed8a3999ad08980f4d1e8aac0fcfbc"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 2,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[3, 41, 4, 40], X[5, 54, 6, 55], X[6, 31, 7, 32], X[9, 34, 10, 35], X[10, 49, 11, 50], X[13, 3, 14, 2], X[16, 55, 17, 56], X[17, 45, 18, 44], X[19, 47, 20, 46], X[20, 58, 21, 57], X[23, 37, 24, 36], X[24, 60, 25, 59], X[26, 37, 27, 38], X[27, 50, 28, 51], X[29, 12, 30, 13], X[30, 53, 31, 54], X[32, 7, 33, 8], X[35, 23, 36, 22], X[38, 2, 39, 1], X[39, 14, 40, 15], X[41, 5, 42, 4], X[42, 16, 43, 15], X[45, 19, 46, 18], X[47, 8, 48, 9], X[48, 33, 49, 34], X[51, 28, 52, 29], X[52, 11, 53, 12], X[56, 44, 57, 43], X[58, 22, 59, 21], X[60, 26, 1, 25]]",
+  "edge_shift": 3,
+  "lower_bound": {
+    "method": "fox_prime",
+    "prime": 3,
+    "value": 2
+  },
+  "previous_proof": {
+    "certificate": "findings/rerouted-2026-12/history/kf122_sh-1_tw-2.5-6d433fa.txt",
+    "sha256": "2e3d81b059f90a07a892103f4c512fe0008afb9b9729105d3ffe80afb34b1413",
+    "value": 5,
+    "moves": 40,
+    "revision": "6d433fa33bb766e73b3d1e1ef02ca183f0fa9228",
+    "previous_proof": {
+      "sha256": "7e6a541ec9fec5c13d6f2ef546d025019ad0753f7266b3b4222f0d2859d19f01",
+      "value": 6,
+      "moves": 32,
+      "certificate": "findings/rerouted-2026-12/history/kf122_sh-1_tw-2.5-initial.txt",
+      "original_rf_certificate_sha256": "679f2b5a3bcd54637dff5ab9e2738cc427f105d9dbb0f6b1f9d03f114e48558f",
+      "origin": "artifacts/double-six-reduction-v1/cert/oct173_p1536s12m3-6-32.cert"
+    },
+    "original_rf_certificate_sha256": "b41a1d8a79afe32966e43a91c99d05ef8a5993d8ce62644a85cb9d6b87cc6a59"
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/f1bcbdc1ef7c7dce.cert",
+    "sha256": "7379a6a394cb6a656e9073e1a6af9dee2e57e59d791bf8908f7c94eac2a92500",
+    "value": 5,
+    "moves": 37
+  },
+  "original_rf_certificate_sha256": "852756a693cb35f3f49f38ab6a212aa7110f76aaffb0323feb4aedcc0b6f3a30",
+  "fixed_projection": {
+    "minimum": 6,
+    "switches": [
+      0,
+      1,
+      2,
+      7,
+      11,
+      24
+    ],
+    "determinant": 4725,
+    "counts_by_size": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        435,
+        0,
+        0
+      ],
+      [
+        4060,
+        0,
+        0
+      ],
+      [
+        27405,
+        154,
+        0
+      ],
+      [
+        142506,
+        466,
+        114
+      ]
+    ],
+    "upper_bound": {
+      "certificate": "findings/rerouted-2026-12/fixed/kf122.txt",
+      "sha256": "0f7f391ea7913fed8b087a78d9a5e6a77ea559803f4ba42f92405dac77c819ea",
+      "value": 6,
+      "moves": 32
+    },
+    "original_rf_certificate_sha256": "0190a80e0218d1b8a8ba56d71fa8375feebbfb7e2e3c2fd794694a69ec34eaad"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "record": "flip_n9_p3_s3",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/flip_n9_p3_s3_complete_invariants.json",
+    "sha256": "0f3a62f581fb7ff19cc27f53c5c855b0fac21aaa62578776d429b33f0d2284f1"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 3,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[2, 51, 3, 52], X[3, 28, 4, 29], X[6, 83, 7, 84], X[7, 60, 8, 61], X[9, 37, 10, 36], X[11, 17, 12, 16], X[12, 90, 13, 89], X[14, 88, 15, 87], X[19, 47, 20, 46], X[21, 45, 22, 44], X[23, 101, 24, 100], X[26, 73, 27, 74], X[27, 50, 28, 51], X[29, 4, 30, 5], X[31, 82, 32, 83], X[33, 59, 34, 58], X[35, 11, 36, 10], X[37, 9, 38, 8], X[41, 69, 42, 68], X[43, 67, 44, 66], X[45, 21, 46, 20], X[47, 98, 48, 99], X[48, 71, 49, 72], X[52, 5, 53, 6], X[53, 30, 54, 31], X[55, 81, 56, 80], X[57, 35, 58, 34], X[59, 33, 60, 32], X[63, 95, 64, 94], X[65, 93, 66, 92], X[67, 43, 68, 42], X[69, 96, 70, 97], X[70, 17, 71, 18], X[74, 2, 75, 1], X[76, 25, 77, 26], X[77, 72, 78, 73], X[78, 49, 79, 50], X[79, 57, 80, 56], X[81, 55, 82, 54], X[84, 61, 85, 62], X[85, 38, 86, 39], X[86, 16, 87, 15], X[88, 14, 89, 13], X[90, 40, 91, 39], X[91, 63, 92, 62], X[93, 65, 94, 64], X[95, 40, 96, 41], X[97, 18, 98, 19], X[99, 25, 100, 24], X[101, 23, 102, 22], X[102, 76, 1, 75]]",
+  "edge_shift": 2,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 3
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/1c6a309c4459c3f8.cert",
+    "sha256": "a6dd8eb6da8ba36b79b84f32879bd915d328559a093441dddc9a459b9615df3c",
+    "value": 11,
+    "moves": 57
+  },
+  "original_rf_certificate_sha256": "325c2f9ae28e04c52e66eaebd36229e636a5ac4f08bdbf848b7c28f341fec75c",
+  "previous_proof": {
+    "certificate": "findings/flip-2026-12/history/flip_n9_p3_s3-d219f84.txt",
+    "sha256": "268d2374483334dd6ab9f1d0f1265c4abf8847bfb456f14768e10c0feabf7133",
+    "value": 11,
+    "moves": 58,
+    "revision": "d219f841027267d5cdbbc98085a11f314a4fb359"
+  }
+}

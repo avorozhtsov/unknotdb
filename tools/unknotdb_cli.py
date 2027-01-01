@@ -233,14 +233,61 @@ def fingerprint_connection(path: Path) -> sqlite3.Connection:
     return result
 
 
-def identification_connection(path: Path) -> sqlite3.Connection:
+def standalone_v6(db: sqlite3.Connection) -> None:
+    """Hide conflicting components. An inconclusive SnapPy run cannot
+    invalidate an independent verified CC0 identification.
+    """
+    db.executescript("""
+        CREATE TEMP TABLE blocked(rep_key BLOB PRIMARY KEY) WITHOUT ROWID;
+        INSERT INTO blocked
+        SELECT rep_key FROM main.graph_vertices WHERE cc0_component_key IN (
+            SELECT cc0_component_key FROM main.snappy_prior_label_agreement
+            WHERE verdict='disagree'
+            UNION
+            SELECT v.cc0_component_key FROM main.snappy_quarantine q
+            JOIN main.graph_vertices v USING(rep_key)
+            WHERE q.reason NOT IN ('ambiguous-census-match',
+                                   'ambiguous-fingerprint-match', 'computation-error')
+        ) OR (cc0_component_key IN (
+            SELECT v.cc0_component_key FROM main.snappy_quarantine q
+            JOIN main.graph_vertices v USING(rep_key)
+        ) AND rep_key NOT IN (
+            SELECT rep_key FROM main.graph_vertex_knot_map
+            WHERE evidence_class='verified' AND mapping_status='verified-cc0-equivalent'
+        ));
+        CREATE TEMP TABLE blocked_sources AS
+        SELECT representation_id FROM main.representations
+        WHERE stopping_key IN blocked;
+        CREATE TEMP VIEW graph_vertex_knot_map AS
+        SELECT * FROM main.graph_vertex_knot_map WHERE rep_key NOT IN blocked;
+        CREATE TEMP VIEW effective_representation_knot_map AS
+        SELECT * FROM main.effective_representation_knot_map
+        WHERE representation_id NOT IN blocked_sources;
+        CREATE TEMP VIEW representation_knot_candidates AS
+        SELECT * FROM main.representation_knot_candidates
+        WHERE representation_id NOT IN blocked_sources;
+        CREATE TEMP VIEW knot_representation_postings AS
+        SELECT * FROM main.knot_representation_postings
+        WHERE (representation_namespace='graph' AND rep_key NOT IN blocked)
+           OR (representation_namespace='source' AND representation_ref NOT IN blocked_sources);
+        PRAGMA query_only=ON;
+    """)
+
+
+def identification_connection(
+    path: Path, *, standalone: bool = False
+) -> sqlite3.Connection:
     result = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
     schema = result.execute("SELECT value FROM meta WHERE key='schema'").fetchone()
+    if standalone and schema == ("unknotdb-graph-identification-v6",):
+        standalone_v6(result)
+        return result
     if schema not in {
         ("unknotdb-identification-maps-v3",),
         ("unknotdb-graph-identification-v4",),
         ("unknotdb-graph-identification-v5",),
     }:
+        result.close()
         raise ValueError("unsupported identification-map schema")
     return result
 
@@ -1053,7 +1100,22 @@ def main() -> None:
         "list-equivalence-candidates",
         "list-identification-gaps",
     }:
-        identifications = identification_connection(args.identifications)
+        identifications = identification_connection(
+            args.identifications,
+            standalone=args.command
+            in {
+                "identification-for-representation",
+                "identification-for-graph",
+                "representations-for-knot",
+            },
+        )
+        snapshot = None
+        if identifications.execute(
+            "SELECT 1 FROM meta WHERE key='schema' AND value='unknotdb-graph-identification-v6'"
+        ).fetchone():
+            snapshot = identifications.execute(
+                "SELECT value FROM meta WHERE key='graph_snapshot_sha256'"
+            ).fetchone()[0]
         if args.command == "identification-for-representation":
             rows = [
                 {
@@ -1211,6 +1273,19 @@ def main() -> None:
                     (args.limit,),
                 )
             ]
+        if snapshot:
+            for row in rows:
+                row["graph_snapshot_sha256"] = snapshot
+                if (
+                    args.command == "identification-for-graph"
+                    and row["knot_id"] is None
+                ):
+                    row["kind"] = "unidentified"
+                    if identifications.execute(
+                        "SELECT 1 FROM blocked WHERE rep_key=?",
+                        (bytes.fromhex(row["rep_key"]),),
+                    ).fetchone():
+                        row["status"] = "quarantined"
         identifications.close()
         emit(rows, args.json)
         return

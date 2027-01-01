@@ -1,0 +1,66 @@
+{
+  "record": "flip_n11_p3_s3",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/flip_n11_p3_s3_complete_invariants.json",
+    "sha256": "a64bbbcc58fc46d2b2c3cc899c522f987b1936c706446d337f77a97198c22b1f"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 3,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[2, 32, 3, 31], X[3, 72, 4, 73], X[4, 39, 5, 40], X[6, 102, 7, 101], X[8, 44, 9, 43], X[10, 42, 11, 41], X[12, 47, 13, 48], X[14, 81, 15, 82], X[15, 18, 16, 19], X[17, 111, 18, 110], X[22, 56, 23, 55], X[24, 87, 25, 88], X[26, 117, 27, 118], X[28, 2, 29, 1], X[30, 122, 31, 121], X[34, 66, 35, 65], X[36, 64, 37, 63], X[37, 33, 38, 32], X[38, 71, 39, 72], X[40, 103, 41, 104], X[42, 10, 43, 9], X[44, 78, 45, 77], X[46, 76, 47, 75], X[49, 20, 50, 21], X[50, 83, 51, 84], X[52, 113, 53, 114], X[54, 24, 55, 23], X[56, 22, 57, 21], X[58, 90, 59, 89], X[60, 25, 61, 26], X[61, 116, 62, 117], X[64, 36, 65, 35], X[66, 34, 67, 33], X[68, 100, 69, 99], X[70, 98, 71, 97], X[73, 104, 74, 105], X[74, 11, 75, 12], X[76, 46, 77, 45], X[78, 110, 79, 109], X[80, 108, 81, 107], X[82, 19, 83, 20], X[84, 51, 85, 52], X[85, 112, 86, 113], X[88, 60, 89, 59], X[90, 58, 91, 57], X[92, 120, 93, 119], X[94, 27, 95, 28], X[95, 62, 96, 63], X[96, 68, 97, 67], X[98, 70, 99, 69], X[100, 8, 101, 7], X[102, 6, 103, 5], X[105, 48, 106, 49], X[106, 13, 107, 14], X[108, 80, 109, 79], X[111, 17, 112, 16], X[114, 53, 115, 54], X[115, 86, 116, 87], X[118, 94, 119, 93], X[120, 92, 121, 91], X[122, 30, 1, 29]]",
+  "edge_shift": 2,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 4
+  },
+  "seifert_graph": {
+    "writhe": 11,
+    "circles": 26,
+    "positive_components": 1,
+    "negative_components": 23,
+    "s_interval": [
+      -14,
+      -8
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/30eef3306951c069.cert",
+    "sha256": "cd6c0b62408a86756320fde480208688b1e37026697b2fba3f4ba0f805007242",
+    "value": 15,
+    "moves": 61
+  },
+  "original_rf_certificate_sha256": "f9ed41f6fd89cb2a330afefc2ab9ef0c139e1b63df0fd0b552dbbcb208f31268",
+  "previous_proof": {
+    "certificate": "findings/seifert-2026-12/history/flip_n11_p3_s3-d5c221b.txt",
+    "sha256": "748bbcf383e201052717b590a2883eb43b7319067dbf79bd27a34393eceb36f7",
+    "value": 15,
+    "moves": 62,
+    "revision": "d5c221bcac83ef3a27ffe8d239516ee78e35d143",
+    "previous_proof": {
+      "certificate": "findings/seifert-2026-12/history/flip_n11_p3_s3-c9e5e30.txt",
+      "sha256": "2880d3741d2b9d86b2e932b585857931ae77c144c4ea5499c49fed4ae3d82446",
+      "value": 15,
+      "moves": 70,
+      "revision": "c9e5e30aedd36f0012c71d84733539902b9bde61",
+      "previous_proof": {
+        "certificate": "findings/seifert-2026-12/history/flip_n11_p3_s3-93400d0.txt",
+        "sha256": "0b302ba1d1bf544514892d7122971ad4a178698f53d594ed205f3d2cdc103ea2",
+        "value": 16,
+        "moves": 67,
+        "revision": "93400d08f7de532e28297d4c123c6aaa161afc91",
+        "previous_proof": {
+          "certificate": "findings/seifert-2026-12/history/flip_n11_p3_s3.txt",
+          "sha256": "aabccc71090547283b1c580a3aeb536f0252fc43a5562c46cb880f2b1c8de6f6",
+          "value": 16,
+          "moves": 74,
+          "revision": "d89c9ae95308a090438f359bc19a00f6142b1b85"
+        }
+      }
+    }
+  }
+}

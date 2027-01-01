@@ -26,6 +26,20 @@ Today the graph is centered on unknotting-number witnesses. The planned
 extension is a **Gordian proof graph** whose paths witness upper bounds on the
 crossing-change distance between arbitrary knot types.
 
+## Atlas v1
+
+[Download the Atlas archive and checksum](https://github.com/avorozhtsov/unknotdb/releases/tag/atlas-v1)
+and follow the [Atlas quickstart](docs/atlas.md). The archive includes a replayable
+106,310-vertex graph, labelled name lookups, 129 diagram records and 3,200 pairs
+with certified crossing-change distance. Queries require only Python 3.11+.
+Name evidence, graph routes and exact distances have separate scopes.
+
+## Verified findings
+
+The [findings register](findings/README.md) pairs replayable certificates with
+separately checked lower bounds and source diagrams. It includes the exact
+values for kf340 and cosmic-love and the certified interval for double-6.
+
 ## Data and research foundations
 
 UnknotDB builds on existing knot tables, computational archives, and published
@@ -93,9 +107,9 @@ unknotdb stores the **witness**: an explicit sequence of moves that a small,
 dependency-free program re-checks from scratch. Certificates live in a git repo,
 submissions are pull requests, and CI is the referee.
 
-## Quickstart
+## Full catalogue quickstart
 
-The current public-facing artifact is the coherent `v0.10.1` pre-release
+For federated catalogue and invariant queries, use the coherent `v0.10.1` pre-release
 bundle. It contains 101,213 graph vertices and 154,828 immutable proof edges;
 full release validation replayed every edge. Download and verify the bundle as
 described under [Coherent graph release bundle](#coherent-graph-release-bundle),

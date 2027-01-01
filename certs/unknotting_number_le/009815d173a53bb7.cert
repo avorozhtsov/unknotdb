@@ -1,0 +1,37 @@
+---
+claim: unknotting_number_le
+value: 5
+subject:
+  canon: "O1+U2+O3+U4+O5+U6+O7-U8-O9+U10+O11+U12+O13+U14+O15-U16-O6+U5+O4+U17+O18+U19+O8-U20-O14+U13+O12+U3+O2+U1+O16-U7-O19+U18+O17+U11+O10+U9+O20-U15-"
+  pd: "PD[X[40,28,1,27], X[2,18,3,17], X[4,16,5,15], X[6,21,7,22], X[8,36,9,35], X[10,26,11,25], X[12,24,13,23], X[14,29,15,30], X[16,4,17,3], X[18,34,19,33], X[20,32,21,31], X[22,37,23,38], X[24,12,25,11], X[26,2,27,1], X[28,40,29,39], X[30,5,31,6], X[32,20,33,19], X[34,10,35,9], X[36,8,37,7], X[38,13,39,14]]"
+  record: "flip_n5_p3_s2"
+alphabet: X
+chirality: unknotdb
+assumes: []
+claim_source: "RF Knots, findings/flip-2026-12/flip_n5_p3_s2.json, diagram from Knot Structures October 2026"
+witness_author: "RF Knots"
+witness_date: 2026-12-13
+---
+XC c=2
+R3 c1=2 c2=7 c3=15
+XC c=11
+R3 c1=3 c2=11 c3=18
+R3 c1=2 c2=19 c3=18
+XC c=1
+R2- c1=1 c2=8
+R3 c1=1 c2=5 c3=2
+R3 c1=12 c2=16 c3=13
+XC c=7
+R2- c1=7 c2=14
+R3 c1=0 c2=14 c3=10
+R1- c=14
+R2- c1=10 c2=12
+XC c=4
+R2- c1=4 c2=9
+R2- c1=0 c2=2
+R2- c1=3 c2=4
+R2- c1=3 c2=6
+R1- c=2
+R2- c1=0 c2=2
+R1- c=1
+R1- c=0

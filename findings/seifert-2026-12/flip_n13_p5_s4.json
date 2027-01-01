@@ -1,0 +1,108 @@
+{
+  "record": "flip_n13_p5_s4",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/flip_n13_p5_s4_complete_invariants.json",
+    "sha256": "c8046448f02c98b0fff962199388c4280f0590442be56a6dfe2bff73c98be0c3"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 6,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[2, 140, 3, 139], X[4, 45, 5, 46], X[5, 53, 6, 52], X[6, 201, 7, 202], X[7, 62, 8, 63], X[9, 109, 10, 108], X[11, 107, 12, 106], X[13, 159, 14, 158], X[15, 157, 16, 156], X[17, 155, 18, 154], X[21, 34, 22, 35], X[22, 79, 23, 80], X[23, 218, 24, 219], X[24, 169, 25, 170], X[28, 126, 29, 125], X[30, 124, 31, 123], X[36, 178, 37, 177], X[38, 176, 39, 175], X[40, 223, 41, 224], X[41, 84, 42, 85], X[44, 137, 45, 138], X[47, 149, 48, 148], X[49, 147, 50, 146], X[51, 145, 52, 144], X[55, 193, 56, 192], X[57, 191, 58, 190], X[59, 189, 60, 188], X[60, 54, 61, 53], X[61, 200, 62, 201], X[63, 110, 64, 111], X[65, 18, 66, 19], X[67, 163, 68, 162], X[69, 161, 70, 160], X[71, 211, 72, 210], X[73, 209, 74, 208], X[75, 207, 76, 206], X[77, 32, 78, 33], X[80, 131, 81, 132], X[82, 173, 83, 174], X[83, 222, 84, 223], X[86, 184, 87, 183], X[88, 182, 89, 181], X[90, 180, 91, 179], X[92, 230, 93, 229], X[94, 228, 95, 227], X[96, 185, 97, 186], X[97, 42, 98, 43], X[98, 135, 99, 136], X[99, 195, 100, 194], X[101, 199, 102, 198], X[103, 197, 104, 196], X[105, 13, 106, 12], X[107, 11, 108, 10], X[109, 9, 110, 8], X[113, 20, 114, 21], X[114, 33, 115, 34], X[115, 78, 116, 79], X[116, 167, 117, 168], X[118, 26, 119, 25], X[119, 215, 120, 214], X[121, 213, 122, 212], X[122, 127, 123, 128], X[124, 30, 125, 29], X[126, 28, 127, 27], X[132, 81, 133, 82], X[133, 172, 134, 173], X[134, 221, 135, 222], X[138, 4, 139, 3], X[140, 2, 141, 1], X[142, 232, 143, 231], X[145, 51, 146, 50], X[147, 49, 148, 48], X[149, 47, 150, 46], X[150, 144, 151, 143], X[151, 202, 152, 203], X[152, 111, 153, 112], X[153, 64, 154, 65], X[155, 17, 156, 16], X[157, 15, 158, 14], X[159, 71, 160, 70], X[161, 69, 162, 68], X[163, 67, 164, 66], X[165, 76, 166, 77], X[166, 31, 167, 32], X[168, 217, 169, 218], X[170, 129, 171, 130], X[174, 40, 175, 39], X[176, 38, 177, 37], X[178, 36, 179, 35], X[180, 90, 181, 89], X[182, 88, 183, 87], X[184, 225, 185, 226], X[186, 43, 187, 44], X[187, 136, 188, 137], X[189, 59, 190, 58], X[191, 57, 192, 56], X[193, 55, 194, 54], X[195, 105, 196, 104], X[197, 103, 198, 102], X[199, 101, 200, 100], X[203, 112, 204, 113], X[204, 19, 205, 20], X[205, 164, 206, 165], X[207, 75, 208, 74], X[209, 73, 210, 72], X[211, 129, 212, 128], X[213, 121, 214, 120], X[215, 26, 216, 27], X[216, 118, 217, 117], X[219, 130, 220, 131], X[220, 171, 221, 172], X[224, 85, 225, 86], X[226, 96, 227, 95], X[228, 94, 229, 93], X[230, 92, 231, 91], X[232, 142, 1, 141]]",
+  "edge_shift": 2,
+  "seifert_graph": {
+    "writhe": 26,
+    "circles": 59,
+    "positive_components": 1,
+    "negative_components": 52,
+    "s_interval": [
+      -32,
+      -18
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/b28d1751fc984156.cert",
+    "sha256": "f1fdb4125268cab888abdc318decd72ca2602ed21e74c08baae7eeac0344fd52",
+    "value": 35,
+    "moves": 138
+  },
+  "original_rf_certificate_sha256": "19fc64998df8a91c9275b777893fa57b0ebcd0256580c44d13413d4e16caf5d1",
+  "previous_proof": {
+    "certificate": "findings/seifert-2026-12/history/flip_n13_p5_s4-bf54568.txt",
+    "sha256": "d816f8d3069b9464c149a16763db8500aeade84c9b4c54866b732dbfcc22edd8",
+    "value": 36,
+    "moves": 125,
+    "revision": "bf545687d32e38addea47f24ea8dbeea860058a7",
+    "previous_proof": {
+      "certificate": "findings/seifert-2026-12/history/flip_n13_p5_s4-d5c221b.txt",
+      "sha256": "ec86f6886b44318781e2dd6da545c032abe32b82dc9345f46a9a533d79ac3ef4",
+      "value": 36,
+      "moves": 127,
+      "revision": "d5c221bcac83ef3a27ffe8d239516ee78e35d143",
+      "previous_proof": {
+        "certificate": "findings/seifert-2026-12/history/flip_n13_p5_s4-c9e5e30.txt",
+        "sha256": "b1ac58124d5f313c9978b2480c7da77be387002f6770ca5f2a56b5307559d55d",
+        "value": 38,
+        "moves": 137,
+        "revision": "c9e5e30aedd36f0012c71d84733539902b9bde61",
+        "previous_proof": {
+          "certificate": "findings/seifert-2026-12/history/flip_n13_p5_s4-877f241.txt",
+          "sha256": "d9bb396764b4447ecf21812f18d40935941b00bd7eeecd46911e3503812730cc",
+          "value": 39,
+          "moves": 139,
+          "revision": "877f2419342293b541dcaa96372fadbce96d4145",
+          "previous_proof": {
+            "certificate": "findings/seifert-2026-12/history/flip_n13_p5_s4.txt",
+            "sha256": "0afbc3b1ab4f8c102650e20c64453ec21b22c1b726f221b6badd343184b659d7",
+            "value": 39,
+            "moves": 141,
+            "revision": "d89c9ae95308a090438f359bc19a00f6142b1b85"
+          }
+        }
+      }
+    }
+  },
+  "mirror_collari": {
+    "writhe": -26,
+    "circles": 59,
+    "negative_vertices": 51,
+    "all_negative_components": 0,
+    "delta_minus": 1,
+    "negative_edges_between_neutral_vertices": [
+      [
+        13,
+        122
+      ]
+    ],
+    "s_lower": 20
+  },
+  "lower_on_input": {
+    "method": "mirror_collari",
+    "value": 10
+  },
+  "lower_bound": {
+    "method": "collari_after_moves",
+    "value": 11,
+    "certificate": "findings/seifert-2026-12/isotopy/flip_n13_p5_s4.txt",
+    "sha256": "3cb7b2d08cccbcd9e5bb1ad13de22e4d10cdb7da3e81c4347fa9ef9e20ea34c2",
+    "mirror": true,
+    "counts": {
+      "writhe": -26,
+      "circles": 61,
+      "negative_vertices": 53,
+      "all_negative_components": 0,
+      "delta_minus": 1,
+      "negative_edges_between_neutral_vertices": [
+        [
+          11,
+          122
+        ]
+      ],
+      "s_lower": 22
+    }
+  }
+}

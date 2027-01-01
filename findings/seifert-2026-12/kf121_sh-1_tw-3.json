@@ -1,0 +1,60 @@
+{
+  "record": "kf121_sh-1_tw-3",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/S_45_d1805_Z3_chiral__m01_complete_invariants.json",
+    "sha256": "39fa87d2a45d8e7a130a137c25fbce514d5f209fadc97eeddc96f9f510341f20"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 4,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[3, 51, 4, 50], X[4, 37, 5, 38], X[7, 80, 8, 81], X[9, 26, 10, 27], X[10, 43, 11, 44], X[11, 92, 12, 93], X[12, 71, 13, 72], X[13, 54, 14, 55], X[19, 29, 20, 28], X[21, 67, 22, 66], X[22, 81, 23, 82], X[23, 8, 24, 9], X[24, 41, 25, 42], X[29, 63, 30, 62], X[31, 87, 32, 86], X[32, 59, 33, 60], X[33, 48, 34, 49], X[35, 76, 36, 77], X[38, 5, 39, 6], X[40, 79, 41, 80], X[42, 25, 43, 26], X[44, 17, 45, 18], X[45, 94, 46, 95], X[49, 3, 50, 2], X[51, 34, 52, 35], X[53, 74, 54, 75], X[55, 14, 56, 15], X[57, 47, 58, 46], X[60, 2, 61, 1], X[63, 19, 64, 18], X[64, 28, 65, 27], X[67, 6, 68, 7], X[68, 39, 69, 40], X[69, 78, 70, 79], X[70, 91, 71, 92], X[72, 15, 73, 16], X[73, 56, 74, 57], X[77, 36, 78, 37], X[82, 65, 83, 66], X[83, 20, 84, 21], X[84, 62, 85, 61], X[87, 58, 88, 59], X[88, 47, 89, 48], X[89, 53, 90, 52], X[90, 75, 91, 76], X[93, 16, 94, 17], X[95, 31, 96, 30], X[96, 86, 1, 85]]",
+  "edge_shift": 3,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 8
+  },
+  "seifert_graph": {
+    "writhe": -20,
+    "circles": 9,
+    "positive_components": 3,
+    "negative_components": 3,
+    "s_interval": [
+      -24,
+      -16
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/dd2bb160e0018256.cert",
+    "sha256": "2a1c26144c69e17d8a4196d506d9bd04c114efd38809bd618c8afaf31d32c44f",
+    "value": 9,
+    "moves": 57
+  },
+  "original_rf_certificate_sha256": "559b62ce4bff378796826c0a840a8767de66132e9f8cd09fa8b9e66aed02bbbd",
+  "previous_proof": {
+    "certificate": "findings/seifert-2026-12/history/kf121_sh-1_tw-3.txt",
+    "sha256": "60f64200e3cc09a166608a43ba1a4d9b68035fcf1cfe070c303e41419856b535",
+    "value": 9,
+    "moves": 85,
+    "revision": "d89c9ae95308a090438f359bc19a00f6142b1b85"
+  },
+  "fixed_projection": {
+    "minimum": 9,
+    "proof": "findings/seifert-2026-12/fixed/README.md",
+    "switches": [
+      28,
+      1,
+      4,
+      5,
+      6,
+      16,
+      17,
+      38,
+      39
+    ]
+  }
+}

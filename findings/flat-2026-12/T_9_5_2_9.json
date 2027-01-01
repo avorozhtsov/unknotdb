@@ -1,0 +1,53 @@
+{
+  "record": "T_9_5_2_9",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/T_9_5_2_9_complete_invariants.json",
+    "sha256": "7cdfedfa91b625ba58aaa088372c3fda442e8641adeb37254f051a757515ec91",
+    "internal_name": "T_9_5_2_9"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 20,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[3, 80, 4, 81], X[4, 39, 5, 40], X[5, 20, 6, 21], X[11, 26, 12, 27], X[12, 101, 13, 102], X[13, 68, 14, 69], X[14, 45, 15, 46], X[16, 7, 17, 8], X[17, 32, 18, 33], X[19, 38, 20, 39], X[24, 85, 25, 86], X[27, 104, 28, 105], X[28, 71, 29, 72], X[29, 46, 30, 47], X[30, 15, 31, 16], X[31, 6, 32, 7], X[35, 2, 36, 3], X[36, 79, 37, 80], X[37, 18, 38, 19], X[42, 23, 43, 24], X[43, 84, 44, 85], X[44, 53, 45, 54], X[48, 9, 49, 10], X[50, 81, 51, 82], X[51, 40, 52, 41], X[52, 21, 53, 22], X[55, 88, 56, 89], X[57, 90, 58, 91], X[59, 92, 60, 93], X[61, 94, 62, 95], X[63, 96, 64, 97], X[65, 98, 66, 99], X[67, 100, 68, 101], X[70, 103, 71, 104], X[73, 10, 74, 11], X[74, 49, 75, 50], X[75, 34, 76, 35], X[76, 109, 77, 110], X[78, 1, 79, 2], X[82, 41, 83, 42], X[83, 22, 84, 23], X[86, 25, 87, 26], X[87, 54, 88, 55], X[89, 56, 90, 57], X[91, 58, 92, 59], X[93, 60, 94, 61], X[95, 62, 96, 63], X[97, 64, 98, 65], X[99, 66, 100, 67], X[102, 69, 103, 70], X[105, 72, 106, 73], X[106, 47, 107, 48], X[107, 8, 108, 9], X[108, 33, 109, 34], X[110, 77, 1, 78]]",
+  "edge_shift": 3,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 25
+  },
+  "seifert_graph": {
+    "writhe": -55,
+    "circles": 6,
+    "positive_components": 6,
+    "negative_components": 1,
+    "s_interval": [
+      -50,
+      -50
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/7c2e0fdfb0787ad2.cert",
+    "value": 25,
+    "moves": 57,
+    "sha256": "0da675963b14f46fe05276ad19698b231f436391776ef5335687e949a73dfded"
+  },
+  "original_rf_certificate_sha256": "8059dea6542412b2f0fca776e5d4a94f25f54de39d845f3a02a31c50a17e4082",
+  "prior_rf": {
+    "portfolio": "positive-v1",
+    "cc": 25,
+    "moves": 57,
+    "sha256": "234e8585d71975b07228124d3b4c1830e146973ee2f0395521b4a101b35bbfa2"
+  },
+  "minimum_moves": {
+    "value": 57,
+    "residual": 33,
+    "at_most_one_slide": false,
+    "states": 14640,
+    "deletions": 112384,
+    "trials": 258640
+  }
+}

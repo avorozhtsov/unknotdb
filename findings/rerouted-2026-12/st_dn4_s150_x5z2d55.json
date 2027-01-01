@@ -1,0 +1,114 @@
+{
+  "record": "st_dn4_s150_x5z2d55",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/st_dn4_s150_x5z2d55_complete_invariants.json",
+    "sha256": "c221e30042f2061bbff02cc4a4e112e5fbda06690beb65c82fdf01a873cd510e"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 6,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[2, 45, 3, 46], X[3, 69, 4, 68], X[6, 24, 7, 23], X[10, 74, 11, 73], X[11, 53, 12, 52], X[12, 32, 13, 31], X[15, 81, 16, 80], X[16, 83, 17, 84], X[18, 55, 19, 56], X[19, 66, 20, 67], X[20, 48, 21, 47], X[21, 44, 22, 45], X[22, 6, 23, 5], X[24, 44, 25, 43], X[27, 64, 28, 65], X[28, 10, 29, 9], X[29, 73, 30, 72], X[30, 52, 31, 51], X[33, 63, 34, 62], X[36, 81, 37, 82], X[37, 59, 38, 58], X[38, 61, 39, 62], X[40, 14, 41, 13], X[42, 7, 43, 8], X[46, 1, 47, 2], X[48, 26, 49, 25], X[49, 9, 50, 8], X[50, 72, 51, 71], X[54, 64, 55, 63], X[56, 17, 57, 18], X[57, 35, 58, 34], X[59, 79, 60, 78], X[65, 26, 66, 27], X[69, 5, 70, 4], X[70, 42, 71, 41], X[74, 54, 75, 53], X[75, 33, 76, 32], X[76, 39, 77, 40], X[77, 61, 78, 60], X[79, 15, 80, 14], X[82, 35, 83, 36], X[84, 67, 1, 68]]",
+  "edge_shift": 2,
+  "previous_proof": {
+    "sha256": "f30ac0dc8169d8f4db530a7aacb0772c46b94fb59e47cbb6e5f8e944a9691430",
+    "value": 8,
+    "moves": 45,
+    "certificate": "findings/rerouted-2026-12/history/st_dn4_s150_x5z2d55-initial.txt",
+    "original_rf_certificate_sha256": "39af7d75331b6a5151c756a40bdac1b281b389991e7278f3a951f034b21e67c6",
+    "origin": "artifacts/double-six-reduction-v1/cert/oct477_p384s9m1-8-45.cert"
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/28563ebb07ad5026.cert",
+    "sha256": "c0b042a5e049019688c6315aae6271247ef347ad7eab688910889911fbcb621d",
+    "value": 7,
+    "moves": 42
+  },
+  "original_rf_certificate_sha256": "bab3c367c24eedfc9e69d827b402193f6a186cc9895e594ed429a74c6cfe27b8",
+  "fixed_projection": {
+    "minimum": 7,
+    "switches": [
+      2,
+      5,
+      10,
+      19,
+      28,
+      31,
+      36
+    ],
+    "determinant": 10633,
+    "counts_by_size": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        42,
+        0,
+        0
+      ],
+      [
+        861,
+        0,
+        0
+      ],
+      [
+        11480,
+        2,
+        0
+      ],
+      [
+        111930,
+        197,
+        20
+      ],
+      [
+        850668,
+        1411,
+        44
+      ],
+      [
+        5245786,
+        10487,
+        264
+      ]
+    ],
+    "upper_bound": {
+      "certificate": "findings/rerouted-2026-12/fixed/stdn4.txt",
+      "sha256": "d45835848d30f9d4cc1a676ce8abc01c251da206305ddab4a4349185a38dd18e",
+      "value": 7,
+      "moves": 42
+    },
+    "original_rf_certificate_sha256": "d7cf0ab18361830a5b529b014eabac7f13344b0f4c1c4b66acb904d99e72e601"
+  },
+  "lower_on_input": {
+    "method": "signature",
+    "value": 4
+  },
+  "lower_bound": {
+    "method": "collari_after_moves",
+    "value": 5,
+    "certificate": "findings/rerouted-2026-12/isotopy/st_dn4_s150_x5z2d55.txt",
+    "sha256": "a4757b20ae1095a54ae1cc61358c9ff03d424052a0fcad880a3a3fab18af51e0",
+    "mirror": false,
+    "counts": {
+      "writhe": 12,
+      "circles": 15,
+      "negative_vertices": 5,
+      "all_negative_components": 0,
+      "delta_minus": 1,
+      "negative_edges_between_neutral_vertices": [
+        [
+          2,
+          15
+        ]
+      ],
+      "s_lower": 10
+    }
+  }
+}
