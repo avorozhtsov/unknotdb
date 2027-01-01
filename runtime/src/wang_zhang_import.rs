@@ -180,14 +180,12 @@ pub fn import_wang_zhang_cube<O: PolicyOracle>(
             if mask.count_ones() != changed {
                 continue;
             }
-            for bit in 0..5_usize {
+            for (bit, &position) in corpus.marked_positions.iter().enumerate() {
                 if mask & (1 << bit) != 0 {
                     continue;
                 }
                 let target_mask = mask | (1 << bit);
-                let crossing = SemanticAction::CrossingChange {
-                    position: corpus.marked_positions[bit],
-                };
+                let crossing = SemanticAction::CrossingChange { position };
                 if crossing.apply(&raw_states[mask as usize])? != raw_states[target_mask as usize] {
                     return Err("Wang--Zhang cube crossing does not reach target raw state".into());
                 }
