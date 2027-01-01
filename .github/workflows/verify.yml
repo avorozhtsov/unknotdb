@@ -16,6 +16,8 @@ jobs:
         run: cargo build --release --manifest-path verifier/Cargo.toml
       - name: check findings against certificate roots and recompute lower bounds
         run: python3 -I tools/check_findings.py
+      - name: Atlas lookup and quarantine tests
+        run: python3 -m unittest discover -s tools/tests -p test_research_lookup.py
       - name: unit tests
         run: cargo test --manifest-path verifier/Cargo.toml
       - name: fmt
