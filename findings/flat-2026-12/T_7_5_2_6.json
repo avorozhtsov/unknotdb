@@ -1,0 +1,53 @@
+{
+  "record": "T_7_5_2_6",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/T_7_5_2_6_complete_invariants.json",
+    "sha256": "621290d1409d7667b87574345d72361be1e073ce2c0422fffa93d182258c65af",
+    "internal_name": "myknot"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 18,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[1, 22, 2, 23], X[2, 57, 3, 58], X[3, 48, 4, 49], X[8, 73, 9, 74], X[9, 38, 10, 39], X[12, 51, 13, 52], X[14, 31, 15, 32], X[15, 66, 16, 67], X[16, 5, 17, 6], X[19, 36, 20, 37], X[20, 71, 21, 72], X[23, 58, 24, 59], X[24, 49, 25, 50], X[26, 61, 27, 62], X[29, 64, 30, 65], X[32, 67, 33, 68], X[33, 6, 34, 7], X[35, 18, 36, 19], X[37, 72, 38, 73], X[40, 75, 41, 76], X[42, 77, 43, 78], X[43, 10, 44, 11], X[45, 80, 46, 1], X[46, 21, 47, 22], X[47, 56, 48, 57], X[52, 13, 53, 14], X[53, 28, 54, 29], X[54, 63, 55, 64], X[55, 4, 56, 5], X[59, 50, 60, 51], X[60, 25, 61, 26], X[62, 27, 63, 28], X[65, 30, 66, 31], X[68, 7, 69, 8], X[69, 34, 70, 35], X[70, 17, 71, 18], X[74, 39, 75, 40], X[76, 41, 77, 42], X[78, 11, 79, 12], X[79, 44, 80, 45]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 18
+  },
+  "seifert_graph": {
+    "writhe": -40,
+    "circles": 5,
+    "positive_components": 5,
+    "negative_components": 1,
+    "s_interval": [
+      -36,
+      -36
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/4c799bbc4603d705.cert",
+    "value": 18,
+    "moves": 42,
+    "sha256": "435663eaafa8e998c2f79065b06a6f19a9aa4a2501139c14b581b9b50e639b85"
+  },
+  "original_rf_certificate_sha256": "992223df63993e87ec9b8b22a42b614184a584376fea871bd651d13fea48f29b",
+  "prior_rf": {
+    "portfolio": "positive-v1",
+    "cc": 18,
+    "moves": 43,
+    "sha256": "159d394fb03bd26f2977c6fcfffa434f0c70b35532b05f4d04cc4605b8fca56b"
+  },
+  "minimum_moves": {
+    "value": 42,
+    "residual": 18,
+    "at_most_one_slide": false,
+    "states": 1044,
+    "deletions": 4308,
+    "trials": 13335
+  }
+}

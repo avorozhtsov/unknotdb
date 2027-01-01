@@ -1,0 +1,41 @@
+{
+  "record": "lj_2_7_11_ph1p571_1p571_0p000",
+  "source": {
+    "url": "https://zenodo.org/records/24628415/files/pd_codes.json",
+    "sha256": "7dc80bc6a1f2c27e89f6966fc954e8a28ebcc4e8b3ebc2423d78b3a7b5d928a1"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 1,
+    "upper": 2
+  },
+  "ordered_pd": "PD[X[1, 15, 2, 14], X[3, 7, 4, 6], X[5, 26, 6, 27], X[7, 3, 8, 2], X[9, 20, 10, 21], X[10, 41, 11, 42], X[12, 22, 13, 21], X[17, 36, 18, 37], X[22, 14, 23, 13], X[23, 8, 24, 9], X[25, 29, 26, 28], X[27, 4, 28, 5], X[29, 25, 30, 24], X[30, 19, 31, 20], X[31, 40, 32, 41], X[32, 16, 33, 15], X[33, 18, 34, 19], X[35, 39, 36, 38], X[37, 16, 38, 17], X[39, 35, 40, 34], X[42, 11, 1, 12]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "linking_form",
+    "value": 2,
+    "determinant": 319,
+    "forms": [
+      {
+        "size": 12,
+        "det": -319,
+        "index": 0,
+        "cofactor": -411
+      },
+      {
+        "size": 9,
+        "det": 319,
+        "index": 0,
+        "cofactor": -62
+      }
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/57cde28c7d7fc49d.cert",
+    "sha256": "1d1182ae6f3aa96f884d16b7813d9dfb92fc4db15a58c6600c6e45e1f3c9b16e",
+    "value": 2,
+    "moves": 37
+  },
+  "original_rf_certificate_sha256": "fe44bc5795bd006904eea71d6815e65e8dad4be1fd8fb9712feccd1a3ca51005"
+}

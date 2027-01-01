@@ -1,0 +1,53 @@
+{
+  "record": "T_11_5_2_9",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/T_11_5_2_9_complete_invariants.json",
+    "sha256": "4bb99d9960663d8bcb022faca65db5ccf2c7089baf1a7753ebcc2fee799b7e55",
+    "internal_name": "T_11_5_2_9"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 21,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[1, 56, 2, 57], X[3, 40, 4, 41], X[7, 74, 8, 75], X[8, 99, 9, 100], X[10, 101, 11, 102], X[11, 122, 12, 123], X[12, 31, 13, 32], X[14, 55, 15, 56], X[15, 106, 16, 107], X[19, 96, 20, 97], X[20, 111, 21, 112], X[22, 71, 23, 72], X[23, 88, 24, 89], X[24, 115, 25, 116], X[28, 119, 29, 120], X[30, 121, 31, 122], X[33, 124, 34, 125], X[35, 126, 36, 127], X[38, 57, 39, 58], X[39, 2, 40, 3], X[41, 4, 42, 5], X[43, 78, 44, 79], X[46, 63, 47, 64], X[48, 73, 49, 74], X[49, 98, 50, 99], X[50, 89, 51, 90], X[52, 27, 53, 28], X[53, 118, 54, 119], X[59, 6, 60, 7], X[60, 45, 61, 46], X[61, 80, 62, 81], X[64, 47, 65, 48], X[65, 18, 66, 19], X[66, 83, 67, 84], X[67, 108, 68, 109], X[68, 93, 69, 94], X[75, 58, 76, 59], X[76, 5, 77, 6], X[77, 42, 78, 43], X[79, 44, 80, 45], X[81, 62, 82, 63], X[82, 17, 83, 18], X[84, 95, 85, 96], X[85, 110, 86, 111], X[87, 70, 88, 71], X[90, 51, 91, 52], X[91, 26, 92, 27], X[92, 117, 93, 118], X[97, 72, 98, 73], X[100, 9, 101, 10], X[102, 127, 103, 128], X[103, 36, 104, 37], X[104, 13, 105, 14], X[105, 54, 106, 55], X[107, 16, 108, 17], X[109, 94, 110, 95], X[112, 21, 113, 22], X[113, 86, 114, 87], X[114, 69, 115, 70], X[116, 25, 117, 26], X[120, 29, 121, 30], X[123, 32, 124, 33], X[125, 34, 126, 35], X[128, 37, 1, 38]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 29
+  },
+  "seifert_graph": {
+    "writhe": -64,
+    "circles": 7,
+    "positive_components": 7,
+    "negative_components": 1,
+    "s_interval": [
+      -58,
+      -58
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/1b793a93e18443e4.cert",
+    "value": 29,
+    "moves": 66,
+    "sha256": "24b507f9f630c4d785034afe55065d7eaab221c9f46aae3b7e848068ff383b0c"
+  },
+  "original_rf_certificate_sha256": "be3be8fbbee0c074a8ed296fd4d97ca1b72bbd3843b76636e37c25678d4b950f",
+  "prior_rf": {
+    "portfolio": "positive-v1",
+    "cc": 29,
+    "moves": 67,
+    "sha256": "8a1838176a8e2f115a8f86a53464cbcc44893cb0977e7e1d7ce1d4c5ce16094d"
+  },
+  "minimum_moves": {
+    "value": 66,
+    "residual": 36,
+    "at_most_one_slide": false,
+    "states": 60750,
+    "deletions": 427275,
+    "trials": 1204875
+  }
+}

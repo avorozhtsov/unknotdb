@@ -1,0 +1,42 @@
+{
+  "record": "kf276_outersp_s0.45_t1.75",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/S_16_d49_D6_amphi__m01_complete_invariants.json",
+    "sha256": "ee4fb8ceedfc10aa3a150792bd767332ba514e61e9aee7e00b5215ae01782807"
+  },
+  "baseline": {
+    "lower": 1,
+    "upper": 2,
+    "field": "pflichtliste.ALGEBRA.unknotting_number_strict_upper"
+  },
+  "ordered_pd": "PD[X[2, 30, 3, 29], X[4, 25, 5, 26], X[6, 15, 7, 16], X[8, 3, 9, 4], X[9, 21, 10, 20], X[11, 1, 12, 32], X[13, 18, 14, 19], X[16, 7, 17, 8], X[17, 28, 18, 29], X[19, 25, 20, 24], X[22, 2, 23, 1], X[23, 13, 24, 12], X[26, 5, 27, 6], X[27, 14, 28, 15], X[30, 22, 31, 21], X[31, 11, 32, 10]]",
+  "edge_shift": 2,
+  "lower_bound": {
+    "method": "linking_form",
+    "value": 2,
+    "determinant": 49,
+    "forms": [
+      {
+        "size": 10,
+        "det": -49,
+        "index": 0,
+        "cofactor": -21
+      },
+      {
+        "size": 6,
+        "det": -49,
+        "index": 2,
+        "cofactor": 21
+      }
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/fdf796c16fbdc41f.cert",
+    "sha256": "576f56a7e411d1ef39b2dd94f5b37788af9273bf8f9de980d8d6c63fcd5e014c",
+    "value": 2,
+    "moves": 18
+  },
+  "original_rf_certificate_sha256": "c70860760f6b4ff99a109f121c1eda48bf4d2a55962a1fefde4dd9cee406a98c"
+}

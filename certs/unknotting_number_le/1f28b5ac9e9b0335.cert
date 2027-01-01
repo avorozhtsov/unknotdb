@@ -1,0 +1,46 @@
+---
+claim: unknotting_number_le
+value: 5
+subject:
+  canon: "O1+O2+O3+U4+U5+O6+O7+U8+U9+U10+O11-U12-O13+U14+O15-U16-O17+O18+U19+O9+U2+O20+O4+U7+U21+U22+O16-U23-O10+U1+O12-U24-O14+O5+U6+O21+U18+O19+O8+U3+U20+U13+O24-U15-O22+U17+O23-U11-"
+  pd: "PD[X[48,19,1,20], X[2,14,3,13], X[6,37,7,38], X[7,26,8,27], X[10,21,11,22], X[11,40,12,41], X[12,31,13,32], X[14,34,15,33], X[16,35,17,36], X[18,30,19,29], X[22,5,23,6], X[23,42,24,43], X[25,36,26,37], X[27,8,28,9], X[28,47,29,48], X[30,2,31,1], X[32,3,33,4], X[34,46,35,45], X[38,9,39,10], X[39,20,40,21], X[41,4,42,5], X[43,24,44,25], X[44,15,45,16], X[46,18,47,17]]"
+  record: "kf106_sh-1_tw-2"
+alphabet: X
+chirality: unknotdb
+assumes: []
+supersedes: [879ed6a257b972966d212fecd54e3122e31bbd133f482b9b1977b37be3327efe]
+claim_source: "RF Knots, findings/seifert-2026-12/kf106_sh-1_tw-2.json, diagram from Knot Structures October 2026"
+witness_author: "RF Knots"
+witness_date: 2026-12-13
+---
+XC c=2
+XC c=4
+XC c=12
+XC c=14
+XC c=22
+R3 c1=0 c2=9 c3=14
+R2- c1=0 c2=23
+R3 c1=6 c2=21 c3=16
+R2- c1=6 c2=7
+R3 c1=3 c2=16 c3=15
+R3 c1=1 c2=7 c3=16
+R3 c1=3 c2=6 c3=10
+R3 c1=2 c2=7 c3=6
+R2- c1=3 c2=7
+R3 c1=7 c2=12 c3=16
+R3 c1=6 c2=14 c3=12
+R2- c1=7 c2=14
+R3 c1=5 c2=15 c3=14
+R2- c1=6 c2=15
+R1- c=5
+R3 c1=1 c2=9 c3=11
+R2- c1=1 c2=8
+R3 c1=0 c2=9 c3=10
+R2- c1=0 c2=1
+R3 c1=2 c2=7 c3=8
+R2- c1=3 c2=8
+R2- c1=2 c2=3
+R1- c=1
+R1- c=3
+R2- c1=0 c2=1
+R1- c=0

@@ -1,0 +1,74 @@
+{
+  "record": "flip_n15_p3_s3",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/flip_n15_p3_s3_complete_invariants.json",
+    "sha256": "36134d2f05ca3923e1bcb5ae2d6fd7f9201ab8fb25c478ee454d6655c4fa31f1"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 3,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[1, 41, 2, 40], X[4, 91, 5, 92], X[5, 48, 6, 49], X[7, 131, 8, 130], X[9, 17, 10, 16], X[10, 134, 11, 133], X[11, 53, 12, 52], X[13, 51, 14, 50], X[15, 132, 16, 133], X[19, 141, 20, 140], X[21, 139, 22, 138], X[23, 63, 24, 62], X[25, 102, 26, 103], X[26, 143, 27, 144], X[29, 151, 30, 150], X[31, 149, 32, 148], X[32, 74, 33, 73], X[34, 113, 35, 114], X[36, 155, 37, 156], X[38, 123, 39, 124], X[39, 82, 40, 83], X[41, 1, 42, 162], X[43, 87, 44, 86], X[45, 85, 46, 84], X[47, 90, 48, 91], X[49, 15, 50, 14], X[51, 13, 52, 12], X[53, 93, 54, 92], X[55, 95, 56, 94], X[57, 134, 58, 135], X[58, 17, 59, 18], X[61, 25, 62, 24], X[63, 23, 64, 22], X[65, 105, 66, 104], X[67, 144, 68, 145], X[68, 27, 69, 28], X[72, 34, 73, 33], X[74, 71, 75, 72], X[75, 152, 76, 153], X[76, 111, 77, 112], X[77, 119, 78, 118], X[79, 117, 80, 116], X[81, 122, 82, 123], X[83, 2, 84, 3], X[85, 45, 86, 44], X[87, 129, 88, 128], X[89, 127, 90, 126], X[93, 57, 94, 56], X[95, 55, 96, 54], X[97, 137, 98, 136], X[99, 18, 100, 19], X[101, 60, 102, 61], X[103, 67, 104, 66], X[105, 65, 106, 64], X[107, 147, 108, 146], X[109, 28, 110, 29], X[110, 69, 111, 70], X[114, 35, 115, 36], X[115, 154, 116, 155], X[117, 79, 118, 78], X[119, 161, 120, 160], X[121, 159, 122, 158], X[124, 3, 125, 4], X[125, 46, 126, 47], X[127, 89, 128, 88], X[129, 9, 130, 8], X[131, 7, 132, 6], X[135, 99, 136, 98], X[137, 97, 138, 96], X[139, 21, 140, 20], X[141, 100, 142, 101], X[142, 59, 143, 60], X[145, 109, 146, 108], X[147, 107, 148, 106], X[149, 31, 150, 30], X[151, 70, 152, 71], X[153, 112, 154, 113], X[156, 37, 157, 38], X[157, 80, 158, 81], X[159, 121, 160, 120], X[161, 43, 162, 42]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "kawamura_lobb",
+    "value": 6
+  },
+  "seifert_graph": {
+    "writhe": 15,
+    "circles": 34,
+    "positive_components": 1,
+    "negative_components": 31,
+    "s_interval": [
+      -18,
+      -12
+    ]
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/1c02996f00395614.cert",
+    "sha256": "b581766932b27e29a436b43a236dd5e057f1d5b9b46a3b52d088f85797ee96e2",
+    "value": 21,
+    "moves": 84
+  },
+  "original_rf_certificate_sha256": "94e9258167ea599bda70736cf4d5955ad3228acb953910ec6bf4909c706c6819",
+  "previous_proof": {
+    "certificate": "findings/seifert-2026-12/history/flip_n15_p3_s3-c197331.txt",
+    "sha256": "0d925adea1547ed7bfcde33be54c5bdb10d78e32585c99c7000e70452fd5551f",
+    "value": 21,
+    "moves": 85,
+    "revision": "c19733118dfec094213e28f2de9821396746cc02",
+    "original_rf_certificate_sha256": "f4eb0daae8f1a07913b4f994b92fe71553c708f6a0cdcd87a8baf8f7984551e3",
+    "previous_proof": {
+      "certificate": "findings/seifert-2026-12/history/flip_n15_p3_s3-d5c221b.txt",
+      "sha256": "756c81c91d77978481307a87d5859e0fbcfef3ee1299b096e2b58e72207ae717",
+      "value": 21,
+      "moves": 86,
+      "revision": "d5c221bcac83ef3a27ffe8d239516ee78e35d143",
+      "previous_proof": {
+        "certificate": "findings/seifert-2026-12/history/flip_n15_p3_s3-c9e5e30.txt",
+        "sha256": "86ebfa230d5d64ecf255382a08812276b318e589816864895e100872b971393f",
+        "value": 21,
+        "moves": 98,
+        "revision": "c9e5e30aedd36f0012c71d84733539902b9bde61",
+        "previous_proof": {
+          "certificate": "findings/seifert-2026-12/history/flip_n15_p3_s3-93400d0.txt",
+          "sha256": "717294f74cb27ea1a6dc9c22cdf4a089120130cc90b8bae00504c02de061bd81",
+          "value": 22,
+          "moves": 84,
+          "revision": "93400d08f7de532e28297d4c123c6aaa161afc91",
+          "previous_proof": {
+            "certificate": "findings/seifert-2026-12/history/flip_n15_p3_s3.txt",
+            "sha256": "3b6f97ec0a5a0de0debd8d47e7bd20cb81bc031697170727814960de2e5abf92",
+            "value": 22,
+            "moves": 86,
+            "revision": "d89c9ae95308a090438f359bc19a00f6142b1b85"
+          }
+        }
+      }
+    }
+  }
+}

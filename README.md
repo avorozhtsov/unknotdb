@@ -26,6 +26,12 @@ Today the graph is centered on unknotting-number witnesses. The planned
 extension is a **Gordian proof graph** whose paths witness upper bounds on the
 crossing-change distance between arbitrary knot types.
 
+## Verified findings
+
+The [findings register](findings/README.md) pairs replayable certificates with
+separately checked lower bounds and source diagrams. It includes the exact
+values for kf340 and cosmic-love and the current local interval for double-6.
+
 ## Data and research foundations
 
 UnknotDB builds on existing knot tables, computational archives, and published

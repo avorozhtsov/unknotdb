@@ -1,0 +1,28 @@
+{
+  "record": "fleet_n6_2_3_5_7_7_7",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/fleet_n6_2_3_5_7_7_7_complete_invariants.json",
+    "sha256": "20325c987e10c4f372773ad6f20de3994b56586baf3fb3da9ff0abe47c736eec"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 13,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[1, 38, 2, 39], X[2, 65, 3, 66], X[3, 32, 4, 33], X[5, 68, 6, 69], X[7, 70, 8, 71], X[9, 72, 10, 73], X[10, 48, 11, 47], X[11, 31, 12, 30], X[13, 58, 14, 59], X[15, 50, 16, 51], X[16, 61, 17, 62], X[18, 63, 19, 64], X[21, 52, 22, 53], X[23, 54, 24, 55], X[25, 56, 26, 57], X[26, 43, 27, 44], X[28, 45, 29, 46], X[31, 48, 32, 49], X[35, 40, 36, 41], X[37, 74, 38, 1], X[39, 34, 40, 35], X[41, 36, 42, 37], X[44, 27, 45, 28], X[46, 29, 47, 30], X[51, 20, 52, 21], X[53, 22, 54, 23], X[55, 24, 56, 25], X[57, 12, 58, 13], X[59, 14, 60, 15], X[60, 49, 61, 50], X[62, 17, 63, 18], X[64, 19, 65, 20], X[66, 33, 67, 34], X[67, 4, 68, 5], X[69, 6, 70, 7], X[71, 8, 72, 9], X[73, 43, 74, 42]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "signature",
+    "value": 13
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/9a7aa7e14bdf73c6.cert",
+    "sha256": "0d46432c7f32250801bdb17f9376b7ab3e8892448f7afe41b70d73635d5678d6",
+    "value": 13,
+    "moves": 37
+  },
+  "original_rf_certificate_sha256": "0b21de310f05d0994d11e66b33e2da397e3c53e27d540be1116346af8137888a"
+}

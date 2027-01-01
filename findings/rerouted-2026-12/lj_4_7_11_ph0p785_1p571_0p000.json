@@ -1,0 +1,88 @@
+{
+  "record": "lj_4_7_11_ph0p785_1p571_0p000",
+  "source": {
+    "url": "https://knot-structures.stainlesssteel4u.de/downloads/knot-corpus_2026-10-31.zip",
+    "archive_sha256": "85284a2673a342c6fa2d390e9adc2d1e2a54bd93b1830de4b95a9b05951868de",
+    "member": "knots/lj_4_7_11_ph0p785_1p571_0p000_complete_invariants.json",
+    "sha256": "27484a84bd576d8d5aaaed0033ca6a1cfcf873f908efa16ccd3b69e242b3c7b1"
+  },
+  "baseline": {
+    "url": "https://zenodo.org/records/24628415/files/u_bounds_data.json",
+    "sha256": "0f559d8ff99478c6c1461abf6d1fece94b827240e3c45efa79010fad4af50450",
+    "lower": 2,
+    "upper": null
+  },
+  "ordered_pd": "PD[X[1, 29, 2, 28], X[2, 46, 3, 45], X[5, 56, 6, 1], X[7, 21, 8, 20], X[11, 52, 12, 53], X[12, 36, 13, 35], X[14, 49, 15, 50], X[15, 27, 16, 26], X[17, 42, 18, 43], X[21, 9, 22, 8], X[22, 39, 23, 40], X[24, 33, 25, 34], X[27, 5, 28, 4], X[29, 47, 30, 46], X[30, 41, 31, 42], X[31, 19, 32, 18], X[32, 25, 33, 26], X[34, 23, 35, 24], X[36, 52, 37, 51], X[37, 11, 38, 10], X[40, 19, 41, 20], X[43, 16, 44, 17], X[44, 4, 45, 3], X[47, 6, 48, 7], X[48, 56, 49, 55], X[50, 13, 51, 14], X[53, 39, 54, 38], X[54, 9, 55, 10]]",
+  "edge_shift": 1,
+  "lower_bound": {
+    "method": "fox_prime",
+    "prime": 3,
+    "value": 2
+  },
+  "fixed_projection": {
+    "minimum": 6,
+    "switches": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      19
+    ],
+    "determinant": 2079,
+    "counts_by_size": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        378,
+        0,
+        0
+      ],
+      [
+        3276,
+        2,
+        1
+      ],
+      [
+        20475,
+        28,
+        3
+      ],
+      [
+        98280,
+        548,
+        66
+      ]
+    ],
+    "upper_bound": {
+      "certificate": "findings/rerouted-2026-12/fixed/lj4711.txt",
+      "sha256": "0bd44b313ae2800d5e2c3512cf88ac6125e23fff62760ea94f3c4ccae9cebbc6",
+      "value": 6,
+      "moves": 26
+    },
+    "original_rf_certificate_sha256": "8c24e5f885f70d9e6449731ddc6e9bb496c8f545174be1e598eeeb1307bd5313"
+  },
+  "previous_proof": {
+    "certificate": "findings/rerouted-2026-12/fixed/lj4711.txt",
+    "sha256": "0bd44b313ae2800d5e2c3512cf88ac6125e23fff62760ea94f3c4ccae9cebbc6",
+    "value": 6,
+    "moves": 26,
+    "origin": "triangle-lift-v1/results/mix457-six-1-6-26.cert",
+    "original_rf_certificate_sha256": "8c24e5f885f70d9e6449731ddc6e9bb496c8f545174be1e598eeeb1307bd5313"
+  },
+  "upper_bound": {
+    "certificate": "certs/unknotting_number_le/76711464e060267b.cert",
+    "sha256": "8fdb56e703370b96a9f07cab44fe6d21b5d92337b6855e699d9116b28a1a48ad",
+    "value": 5,
+    "moves": 45
+  },
+  "original_rf_certificate_sha256": "a7843b65e96786df0d7b91434eb8d435b577f174df8b4e96c12111684f0118d5"
+}

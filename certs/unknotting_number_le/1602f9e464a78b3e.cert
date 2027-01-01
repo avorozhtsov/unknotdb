@@ -1,0 +1,39 @@
+---
+claim: unknotting_number_le
+value: 8
+subject:
+  canon: "O1+O2+O3-U4+O5+U6+U7+O8+O9+U10+O11+U3-U12+O13+U14+O15+U16+O17+U18+U19+O20+U21+U22-O12+U13+O14+U15+O16+U17+O18+U2+U9+O10+U11+U23+O7+U8+O23+O4+U5+O6+U24+O25+O22-O19+U20+O21+U1+O24+U25+"
+  pd: "PD[X[50,39,1,40], X[2,41,3,42], X[4,43,5,44], X[7,34,8,35], X[9,36,10,37], X[10,31,11,32], X[13,28,14,29], X[15,7,16,6], X[16,37,17,38], X[17,20,18,21], X[19,26,20,27], X[21,46,22,47], X[23,48,24,49], X[24,46,25,45], X[25,18,26,19], X[27,12,28,13], X[29,14,30,15], X[30,33,31,34], X[32,11,33,12], X[35,8,36,9], X[38,49,39,50], X[40,1,41,2], X[42,3,43,4], X[44,5,45,6], X[47,22,48,23]]"
+  record: "fleet_n6_2_3_3_3_3_7"
+alphabet: X
+chirality: unknotdb
+assumes: []
+claim_source: "RF Knots, findings/mixed-2026-12/fleet_n6_2_3_3_3_3_7.json, diagram from Knot Structures October 2026"
+witness_author: "RF Knots"
+witness_date: 2026-12-13
+---
+XC c=11
+R2- c1=11 c2=24
+R2- c1=11 c2=12
+XC c=5
+R2- c1=5 c2=15
+R1- c=13
+XC c=8
+R2- c1=8 c2=10
+R1- c=8
+R3 c1=4 c2=7 c3=8
+R3 c1=4 c2=5 c3=7
+XC c=3
+R2- c1=3 c2=10
+R2- c1=5 c2=7
+XC c=0
+R2- c1=0 c2=7
+XC c=0
+R2- c1=0 c2=6
+XC c=0
+R2- c1=0 c2=5
+R1- c=4
+XC c=0
+R2- c1=0 c2=3
+R1- c=0
+R1- c=0

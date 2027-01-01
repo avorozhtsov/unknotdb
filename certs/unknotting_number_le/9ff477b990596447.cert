@@ -1,0 +1,35 @@
+---
+claim: unknotting_number_le
+value: 6
+subject:
+  canon: "O1+O2+U3+O4+O5+U6+O7+U8+U9+O10+O11+U12+U13+O14+U2+O15+U16+O17+O12+U11+O8+U18+U4+O3+O19+U20+U14+U1+O21+O13+U10+O9+O20+U19+O18+U7+U17+O16+O6+U5+U15+U21+"
+  pd: "PD[X[42,20,1,19], X[1,31,2,30], X[3,13,4,12], X[6,28,7,27], X[9,37,10,36], X[10,24,11,23], X[11,5,12,4], X[14,34,15,33], X[15,3,16,2], X[17,27,18,26], X[20,42,21,41], X[22,36,23,35], X[24,8,25,7], X[25,19,26,18], X[28,6,29,5], X[29,17,30,16], X[31,41,32,40], X[34,14,35,13], X[37,9,38,8], X[38,22,39,21], X[39,33,40,32]]"
+  record: "cosmic-love"
+alphabet: X
+chirality: unknotdb
+assumes: []
+claim_source: "RF Knots, findings/cosmic-love.json, diagram from Knot Structures sculpture PD"
+witness_author: "RF Knots"
+witness_date: 2026-12-12
+---
+XC c=3
+R2- c1=3 c2=14
+XC c=6
+R2- c1=6 c2=15
+XC c=0
+R2- c1=0 c2=8
+XC c=2
+R2- c1=2 c2=12
+XC c=2
+R2- c1=2 c2=7
+R1- c=2
+R1- c=1
+R1- c=1
+XC c=2
+R2- c1=2 c2=6
+R1- c=2
+R1- c=1
+R1- c=1
+R1- c=0
+R1- c=0
+R1- c=0
